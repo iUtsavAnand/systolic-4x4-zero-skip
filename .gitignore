@@ -1,0 +1,15 @@
+# Compiled simulation binaries & large waveform dumps
+*.vvp
+waves/*.vcd
+backup/
+
+# External PDK liberty files (re-fetched via synthesis script)
+pdk/*.lib
+pdk/*.lib.gz
+
+# Synthesized netlists & raw logs (keep summary scripts and plots)
+synth/*.log
+synth/*.stat
+synth/*_gates.v
+synth/*_sky130.v
+__pycache__/

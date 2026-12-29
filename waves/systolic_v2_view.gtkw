@@ -1,0 +1,27 @@
+[timestart] 735000
+[zoom] -6.5
+@28
+tb_systolic.clk
+tb_systolic.w_load_en
+tb_systolic.clear_acc
+@200
+-Zero-Skip v2 PE (1,0): w_reg=-11, a_in=[0,15,0,0]
+@28
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.valid_in
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.mac_active
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.mac_skipped
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.w_zero_reg
+@424
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.w_reg[7:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.a_in[7:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.a_last[7:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.a_iso[7:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.prod[15:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.p_in[31:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.p_iso[31:0]
+tb_systolic.u_zs.GEN_R[1].GEN_C[0].u_pe.p_out[31:0]
+@200
+-Baseline PE (1,0): Bit-Exact Equivalence Check
+@424
+tb_systolic.u_base.GEN_R[1].GEN_C[0].u_pe.prod[15:0]
+tb_systolic.u_base.GEN_R[1].GEN_C[0].u_pe.p_out[31:0]
