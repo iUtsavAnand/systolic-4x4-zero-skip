@@ -107,3 +107,11 @@ SIMCELLS="$(yosys-config --datdir 2>/dev/null || echo /usr/share/yosys)/simcells
 iverilog -g2012 -o sim_gls.vvp "$SIMCELLS" synth/systolic_4x4_baseline_gates.v synth/systolic_4x4_zero_skip_gates.v tb/tb_systolic_gls.sv
 vvp sim_gls.vvp && python3 synth/gls_toggle_audit.py
 ```
+
+## Physical Design Layouts (Sky130 HD)
+
+| Design | Layout Render |
+| :--- | :---: |
+| **4×4 Flat Array (`E2_flat_15ns`)** | ![4x4 Flat Layout](docs/images/klayout4x4.png) |
+| **Single PE — Zero-Skip (`E1_ss_clean`)** | ![PE Zero-Skip](docs/images/pe_zero_skip_labelled.png) |
+| **Single PE — Baseline (`E1_100MHz`)** | ![PE Baseline](docs/images/pe_baseline_labelled.png) |
