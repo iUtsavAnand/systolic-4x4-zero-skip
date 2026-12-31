@@ -13,3 +13,9 @@ synth/*.stat
 synth/*_gates.v
 synth/*_sky130.v
 __pycache__/
+
+pd/*/runs/
+*.vcd
+*.vvp
+*.gds
+*.odb

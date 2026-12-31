@@ -1,0 +1,179 @@
+{
+  "DESIGN_NAME": "systolic_4x4_zero_skip",
+  "VERILOG_FILES": [
+    "dir::../../rtl/systolic_4x4_zero_skip.sv"
+  ],
+  "USE_SLANG": true,
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 15.0,
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [
+    0,
+    0,
+    733.92,
+    776.8
+  ],
+  "MACROS": {
+    "pe_zero_skip": {
+      "instances": {
+        "GEN_R[0].GEN_C[0].u_pe": {
+          "location": [
+            40.0,
+            40.0
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[0].GEN_C[1].u_pe": {
+          "location": [
+            203.48,
+            40.0
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[0].GEN_C[2].u_pe": {
+          "location": [
+            366.96,
+            40.0
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[0].GEN_C[3].u_pe": {
+          "location": [
+            530.44,
+            40.0
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[1].GEN_C[0].u_pe": {
+          "location": [
+            40.0,
+            214.2
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[1].GEN_C[1].u_pe": {
+          "location": [
+            203.48,
+            214.2
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[1].GEN_C[2].u_pe": {
+          "location": [
+            366.96,
+            214.2
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[1].GEN_C[3].u_pe": {
+          "location": [
+            530.44,
+            214.2
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[2].GEN_C[0].u_pe": {
+          "location": [
+            40.0,
+            388.4
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[2].GEN_C[1].u_pe": {
+          "location": [
+            203.48,
+            388.4
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[2].GEN_C[2].u_pe": {
+          "location": [
+            366.96,
+            388.4
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[2].GEN_C[3].u_pe": {
+          "location": [
+            530.44,
+            388.4
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[3].GEN_C[0].u_pe": {
+          "location": [
+            40.0,
+            562.6
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[3].GEN_C[1].u_pe": {
+          "location": [
+            203.48,
+            562.6
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[3].GEN_C[2].u_pe": {
+          "location": [
+            366.96,
+            562.6
+          ],
+          "orientation": "N"
+        },
+        "GEN_R[3].GEN_C[3].u_pe": {
+          "location": [
+            530.44,
+            562.6
+          ],
+          "orientation": "N"
+        }
+      },
+      "lef": [
+        "dir::../pe_zero_skip/runs/E1_ss_clean/final/lef/pe_zero_skip.lef"
+      ],
+      "gds": [
+        "dir::../pe_zero_skip/runs/E1_ss_clean/final/gds/pe_zero_skip.gds"
+      ],
+      "lib": {
+        "nom_tt_025C_1v80": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/nom_tt_025C_1v80/pe_zero_skip__nom_tt_025C_1v80.lib"
+        ],
+        "min_tt_025C_1v80": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/min_tt_025C_1v80/pe_zero_skip__min_tt_025C_1v80.lib"
+        ],
+        "max_tt_025C_1v80": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/max_tt_025C_1v80/pe_zero_skip__max_tt_025C_1v80.lib"
+        ],
+        "nom_ss_100C_1v60": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/nom_ss_100C_1v60/pe_zero_skip__nom_ss_100C_1v60.lib"
+        ],
+        "min_ss_100C_1v60": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/min_ss_100C_1v60/pe_zero_skip__min_ss_100C_1v60.lib"
+        ],
+        "max_ss_100C_1v60": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/max_ss_100C_1v60/pe_zero_skip__max_ss_100C_1v60.lib"
+        ],
+        "nom_ff_n40C_1v95": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/nom_ff_n40C_1v95/pe_zero_skip__nom_ff_n40C_1v95.lib"
+        ],
+        "min_ff_n40C_1v95": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/min_ff_n40C_1v95/pe_zero_skip__min_ff_n40C_1v95.lib"
+        ],
+        "max_ff_n40C_1v95": [
+          "dir::../pe_zero_skip/runs/E1_ss_clean/final/lib/max_ff_n40C_1v95/pe_zero_skip__max_ff_n40C_1v95.lib"
+        ]
+      },
+      "vh": [
+        "dir::../pe_zero_skip/runs/E1_ss_clean/final/vh/pe_zero_skip.vh"
+      ]
+    }
+  },
+  "PDN_MACRO_CONNECTIONS": [
+    "GEN_R.*u_pe VPWR VGND vccd1 vssd1"
+  ],
+  "IO_PIN_ORDER_CFG": "dir::../systolic_4x4_flat/pin_order.cfg",
+  "SYNTH_STRATEGY": "DELAY 4",
+  "SYNTH_ELABORATE_ONLY": false,
+  "SYNTH_FLAT_TOP": false
+}
