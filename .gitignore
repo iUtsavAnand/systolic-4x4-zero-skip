@@ -19,3 +19,4 @@ pd/*/runs/
 *.vvp
 *.gds
 *.odb
+layerproperties.lyp
